@@ -31,4 +31,4 @@ It's the generalization that counts!
 4. overfitting
 consider bias and variance. low bias and high variance may mean overfitting.
 Strong false assumptions can be better than weak true ones, because a learner with the latter needs more data to avoid overfitting.
-two ways try to avoid overfitting: add a regularization term, perform a statistical significance test before adding a structure.
+two ways try to avoid overfitting: add a regularization term, perform a statistical significance test before adding a structure, adding false discovery rate.
