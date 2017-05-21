@@ -1,3 +1,4 @@
+发现了中文翻译版，挺好。http://www.36dsj.com/archives/22728
 1.learning = representation + evalutation + optimation
 Representation
   Instances: KNN/SVM
